@@ -1,4 +1,6 @@
 
+import KitForm from "./KitForm";
+
 function Star() {
   return (
     <span className="logo-star" aria-label="KOLD WRLD star">
@@ -115,7 +117,6 @@ export default function Home() {
             Garments, details and objects are
             developed with intention and purpose.
           </p>
-
           <div className="archive-piece">
             <p className="eyebrow">
               KOLD WRLD — ARCHIVE SERIES
@@ -124,7 +125,6 @@ export default function Home() {
             <p className="archive-status">
               COMING SOON
             </p>
-
             <div className="archive-views">
               <figure>
                 <img
@@ -141,7 +141,6 @@ export default function Home() {
                 <figcaption>BACK VIEW</figcaption>
               </figure>
             </div>
-
             <p className="archive-description">
               WHITE / CAMO
               <span>280 GSM HEAVYWEIGHT COTTON</span>
@@ -168,6 +167,10 @@ export default function Home() {
             Follow the evolution of KOLD WRLD
             as the archive takes shape.
           </p>
+
+          {/* KIT EMAIL WAITLIST */}
+          <KitForm />
+
           <p className="eyebrow">
             FIRST RELEASE · LAGOS, NIGERIA
           </p>
