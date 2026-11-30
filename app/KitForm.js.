@@ -1,22 +1,26 @@
 
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 export default function KitForm() {
-  useEffect(() => {
-    const script = document.createElement("script");
+  const formRef = useRef(null);
 
+  useEffect(() => {
+    const container = formRef.current;
+    if (!container) return;
+
+    const script = document.createElement("script");
     script.async = true;
     script.dataset.uid = "80211e6716";
     script.src = "https://kold-wrld.kit.com/80211e6716/index.js";
 
-    document.body.appendChild(script);
+    container.appendChild(script);
 
     return () => {
-      script.remove();
+      container.innerHTML = "";
     };
   }, []);
 
-  return <div className="kit-form" />;
+  return <div ref={formRef} className="kit-form" />;
 }
