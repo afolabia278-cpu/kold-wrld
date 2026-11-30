@@ -1,26 +1,28 @@
 
 "use client";
 
-import { useEffect, useRef } from "react";
-
 export default function KitForm() {
-  const formRef = useRef(null);
+  return (
+    <form
+      action="https://app.kit.com/forms/10261444/subscriptions"
+      method="post"
+      data-sv-form="10261444"
+      data-uid="80211e6716"
+      data-format="inline"
+      data-version="5"
+      className="kit-form"
+    >
+      <input
+        type="email"
+        name="email_address"
+        placeholder="EMAIL ADDRESS"
+        aria-label="Email Address"
+        required
+      />
 
-  useEffect(() => {
-    const container = formRef.current;
-    if (!container) return;
-
-    const script = document.createElement("script");
-    script.async = true;
-    script.dataset.uid = "80211e6716";
-    script.src = "https://kold-wrld.kit.com/80211e6716/index.js";
-
-    container.appendChild(script);
-
-    return () => {
-      container.innerHTML = "";
-    };
-  }, []);
-
-  return <div ref={formRef} className="kit-form" />;
+      <button type="submit">
+        JOIN THE ARCHIVE
+      </button>
+    </form>
+  );
 }
