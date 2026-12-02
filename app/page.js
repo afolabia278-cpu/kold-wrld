@@ -1,6 +1,4 @@
 
-import KitForm from "./KitForm";
-
 function Star() {
   return (
     <span className="logo-star" aria-label="KOLD WRLD star">
@@ -167,9 +165,6 @@ export default function Home() {
             Follow the evolution of KOLD WRLD
             as the archive takes shape.
           </p>
-
-          {/* KIT EMAIL WAITLIST */}
-          <KitForm />
 
           <p className="eyebrow">
             FIRST RELEASE · LAGOS, NIGERIA
