@@ -1,4 +1,6 @@
 
+import BrevoForm from "./BrevoForm";
+
 function Star() {
   return (
     <span className="logo-star" aria-label="KOLD WRLD star">
@@ -165,6 +167,8 @@ export default function Home() {
             Follow the evolution of KOLD WRLD
             as the archive takes shape.
           </p>
+
+          <BrevoForm />
 
           <p className="eyebrow">
             FIRST RELEASE · LAGOS, NIGERIA
