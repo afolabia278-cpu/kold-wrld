@@ -304,6 +304,11 @@ export default function Home() {
 
           <p>AN ARCHIVE OF A FROZEN WORLD.</p>
 
+          <div className="footer-cold-room">
+            <span>THE COLD ROOM</span>
+            <span>LAGOS, NIGERIA</span>
+          </div>
+
           <a href="#top" className="back-to-top">
             BACK TO TOP ↑
           </a>
