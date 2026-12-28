@@ -3,10 +3,14 @@ import BrevoForm from "./BrevoForm";
 
 function Star() {
   return (
-    <span className="logo-star" aria-label="KOLD WRLD star">
+    <span className="logo-star" aria-hidden="true">
       ✦
     </span>
   );
+}
+
+function SectionLabel({ children }) {
+  return <p className="eyebrow">{children}</p>;
 }
 
 export default function Home() {
@@ -14,199 +18,302 @@ export default function Home() {
     <main>
       {/* HEADER */}
       <header className="container header">
-        <a href="/" className="logo">
+        <a href="#top" className="logo">
           KOLD WRLD<Star />
         </a>
-        <nav className="nav">
+
+        <nav className="nav" aria-label="Main navigation">
           <a href="#story">STORY</a>
           <a href="#archive">ARCHIVE</a>
-          <a href="#join">JOIN</a>
+          <a href="#join">RELEASE</a>
+          <a href="#contact">CONTACT</a>
         </nav>
       </header>
 
       {/* HERO */}
-      <section className="hero">
-        <p className="eyebrow">
-          AN ARCHIVE OF A FROZEN WORLD
-        </p>
-        <div className="hero-mark">
-          <Star />
+      <section className="hero" id="top">
+        <div className="hero-content">
+          <SectionLabel>
+            INDEPENDENT FASHION LABEL · LAGOS, NIGERIA
+          </SectionLabel>
+
+          <div className="hero-mark">
+            <Star />
+          </div>
+
+          <p className="hero-kicker">
+            AN ARCHIVE OF A FROZEN WORLD
+          </p>
+
+          <h1>KOLD WRLD</h1>
+
+          <h2 className="hero-campaign">
+            YOU'RE EARLY.
+            <br />
+            <span>THAT'S THE POINT.</span>
+          </h2>
+
+          <p className="hero-description">
+            A world built from survival.
+            <br />
+            An identity shaped by experience.
+          </p>
+
+          <a href="#story" className="hero-link">
+            ENTER THE WORLD <span>↘</span>
+          </a>
         </div>
-        <h1>KOLD WRLD</h1>
-        <p>KIDS WHO HAD TO GROW UP COLD.</p>
-        <span className="hero-index">
-          INDEPENDENT FASHION LABEL · LAGOS, NIGERIA
-        </span>
+
+        <div className="hero-bottom">
+          <span>EST. BELOW ZERO</span>
+          <span>LAGOS — GLOBAL</span>
+          <span>001 / THE BEGINNING</span>
+        </div>
       </section>
 
       {/* PHILOSOPHY */}
       <section className="statement">
-        <p className="eyebrow">
-          THE BRAND PHILOSOPHY
-        </p>
-        <h2>
-          THE WORLD DOESN’T OWE YOU WARMTH.
-        </h2>
-        <p className="statement-note">
-          So we learned to make our own.
-        </p>
-        <p>RESILIENCE. SURVIVAL. EVOLUTION.</p>
-      </section>
+        <div className="container statement-inner">
+          <SectionLabel>
+            THE BRAND PHILOSOPHY
+          </SectionLabel>
 
-      {/* BRAND STORY */}
-      <section className="section" id="story">
-        <div className="container">
-          <p className="eyebrow">
-            01 — OUR STORY
-          </p>
           <h2>
-            KIDS WHO HAD TO GROW UP COLD.
+            THE WORLD DOESN'T
+            <br />
+            OWE YOU <span>WARMTH.</span>
           </h2>
-          <p className="section-copy">
-            KOLD WRLD was built around a simple truth:
-            not everyone grows up in warmth.
+
+          <p className="statement-note">
+            So we learned to make our own.
           </p>
-          <p className="section-copy">
-            Some grow through uncertainty, hardship,
-            silence and circumstances that demand
-            strength before they're ready.
-          </p>
-          <p className="section-copy">
-            KOLD WRLD takes its name from
-            Kids Who Had To Grow Up Cold.
-          </p>
-          <p className="section-copy">
-            It represents a generation shaped by
-            realities they didn't choose — learning
-            to adapt, endure and evolve in a world
-            that offers no guarantees.
-          </p>
-          <p className="section-copy">
-            We see clothing as more than something
-            to wear. It is a record of identity,
-            experience and survival.
-          </p>
-          <p className="section-copy">
-            Born in Lagos, Nigeria. Created with
-            a global perspective.
-          </p>
-          <p className="eyebrow">
-            KOLD WRLD IS NOT ABOUT CELEBRATING THE COLD.
-          </p>
-          <h2>
-            It's about what you become because of it.
-          </h2>
+
+          <div className="statement-footer">
+            RESILIENCE. &nbsp; SURVIVAL. &nbsp; EVOLUTION.
+          </div>
         </div>
       </section>
 
-      {/* THE ARCHIVE */}
-      <section className="section" id="archive">
+      {/* STORY */}
+      <section className="section" id="story">
         <div className="container">
-          <p className="eyebrow">
-            02 — THE ARCHIVE
-          </p>
-          <h2>
-            OBJECTS OF A FROZEN WORLD.
+          <div className="section-heading">
+            <SectionLabel>01 — THE ORIGIN</SectionLabel>
+            <span className="section-index">KW / 001</span>
+          </div>
+
+          <h2 className="story-title">
+            KIDS WHO HAD
+            <br />
+            TO GROW UP COLD.
           </h2>
-          <p className="section-copy">
-            An evolving archive of identity,
-            experience and survival.
-          </p>
-          <p className="section-copy">
-            Every piece begins with an idea.
-            Garments, details and objects are
-            developed with intention and purpose.
-          </p>
-          <div className="archive-piece">
-            <p className="eyebrow">
-              KOLD WRLD — ARCHIVE SERIES
+
+          <div className="story-grid">
+            <p className="section-copy story-lead">
+              Not everyone grows up in warmth.
+              Some grow through circumstances
+              that demand strength before
+              they're ready.
             </p>
-            <h3>THE WARMTH TEE</h3>
-            <p className="archive-status">
-              COMING SOON
+
+            <div className="story-body">
+              <p className="section-copy">
+                KOLD WRLD takes its name from
+                Kids Who Had To Grow Up Cold.
+              </p>
+
+              <p className="section-copy">
+                It represents a generation shaped
+                by realities they didn't choose.
+                Learning to adapt, endure and evolve
+                in a world that offers no guarantees.
+              </p>
+
+              <p className="section-copy">
+                We see clothing as more than
+                something to wear. It is a record
+                of identity, experience and survival.
+              </p>
+
+              <p className="story-signature">
+                DESIGNED IN LAGOS.
+                <br />
+                CREATED FOR THE WORLD.
+              </p>
+            </div>
+          </div>
+
+          <div className="story-closing">
+            <SectionLabel>
+              WHAT WE STAND FOR
+            </SectionLabel>
+
+            <h3>
+              WE ARE NOT DEFINED BY THE COLD.
+              <br />
+              <span>WE ARE DEFINED BY WHAT WE BECOME.</span>
+            </h3>
+          </div>
+        </div>
+      </section>
+
+      {/* ARCHIVE */}
+      <section className="section archive-section" id="archive">
+        <div className="container">
+          <div className="section-heading">
+            <SectionLabel>02 — THE ARCHIVE</SectionLabel>
+            <span className="section-index">OBJECTS / 001</span>
+          </div>
+
+          <div className="archive-intro">
+            <h2>
+              OBJECTS OF
+              <br />
+              A FROZEN WORLD.
+            </h2>
+
+            <p className="section-copy">
+              An evolving collection of garments
+              and objects documenting identity,
+              experience and survival.
             </p>
+          </div>
+
+          <article className="archive-piece">
+            <div className="archive-topline">
+              <span>KOLD WRLD — ARCHIVE SERIES</span>
+              <span>ARCHIVE 001</span>
+            </div>
+
+            <div className="archive-title-row">
+              <h3>THE WARMTH TEE</h3>
+              <span className="archive-status">
+                IN DEVELOPMENT
+              </span>
+            </div>
+
             <div className="archive-views">
               <figure>
                 <img
                   src="/warmth-tee-front.png.jpg"
-                  alt="White KOLD WRLD The Warmth Tee front view"
+                  alt="KOLD WRLD Warmth Tee front concept"
                 />
-                <figcaption>FRONT VIEW</figcaption>
+                <figcaption>
+                  <span>01 / FRONT</span>
+                  <span>GARMENT STUDY</span>
+                </figcaption>
               </figure>
+
               <figure>
                 <img
                   src="/warmth-tee-back.png.jpg"
-                  alt="White KOLD WRLD The Warmth Tee back view with camo artwork"
+                  alt="KOLD WRLD Warmth Tee back concept"
                 />
-                <figcaption>BACK VIEW</figcaption>
+                <figcaption>
+                  <span>02 / BACK</span>
+                  <span>GARMENT STUDY</span>
+                </figcaption>
               </figure>
             </div>
-            <p className="archive-description">
-              WHITE / CAMO
-              <span>280 GSM HEAVYWEIGHT COTTON</span>
-            </p>
-          </div>
 
-          <p className="eyebrow">
-            THE FIRST COLLECTION IS IN DEVELOPMENT.
-          </p>
+            <div className="archive-description">
+              <span>WHITE / CAMO</span>
+              <span>280 GSM HEAVYWEIGHT COTTON</span>
+              <span>FIRST RELEASE</span>
+            </div>
+
+            <p className="archive-disclaimer">
+              CONCEPT PRESENTATION — FINAL SAMPLE AND
+              PRODUCTION DETAILS SUBJECT TO APPROVAL.
+            </p>
+          </article>
+
+          <div className="archive-end">
+            <SectionLabel>
+              THE FIRST COLLECTION IS IN DEVELOPMENT.
+            </SectionLabel>
+            <p>MORE TO BE DOCUMENTED.</p>
+          </div>
         </div>
       </section>
 
       {/* FIRST RELEASE */}
-      <section className="section" id="join">
-        <div className="container">
-          <p className="eyebrow">
+      <section className="release-section" id="join">
+        <div className="container release-inner">
+          <SectionLabel>
             03 — FIRST RELEASE
-          </p>
+          </SectionLabel>
+
           <h2>
-            BE PART OF THE ARCHIVE.
+            BE PART OF
+            <br />
+            <span>THE ARCHIVE.</span>
           </h2>
-          <p className="section-copy">
-            The first release is approaching.
-            Follow the evolution of KOLD WRLD
-            as the archive takes shape.
+
+          <p className="release-copy">
+            The beginning of KOLD WRLD.
+            Receive first-release announcements
+            and follow the evolution of the archive.
           </p>
 
-          <BrevoForm />
+          <div className="release-form">
+            <BrevoForm />
+          </div>
 
-          <p className="eyebrow">
+          <p className="release-note">
             FIRST RELEASE · LAGOS, NIGERIA
           </p>
-          <h2>
-            COMING SOON.
-          </h2>
-          <p className="section-copy">
-            RELEASE ANNOUNCEMENT TO FOLLOW.
+
+          <p className="release-status">
+            ANNOUNCEMENT TO FOLLOW.
           </p>
         </div>
       </section>
 
       {/* CONTACT */}
-      <section className="section" id="contact">
+      <section className="section contact-section" id="contact">
         <div className="container">
-          <p className="eyebrow">
-            04 — CONTACT
-          </p>
+          <div className="section-heading">
+            <SectionLabel>04 — CONTACT</SectionLabel>
+            <span className="section-index">OPEN CHANNEL</span>
+          </div>
+
           <h2>
-            For enquiries and collaborations.
+            THE WORLD
+            <br />
+            IS STILL FORMING.
           </h2>
+
           <p className="section-copy">
-            KOLD WRLD is building its world.
-            Official contact information will
-            be announced here.
+            For enquiries, creative collaborations
+            and brand-related communication.
+          </p>
+
+          <p className="contact-note">
+            OFFICIAL CONTACT DETAILS COMING SOON.
           </p>
         </div>
       </section>
 
       {/* FOOTER */}
-      <footer className="container footer">
-        <a href="/" className="logo">
-          KOLD WRLD<Star />
-        </a>
-        <p>
-          THE COLD ROOM — LAGOS, NIGERIA
-        </p>
+      <footer className="footer">
+        <div className="container footer-main">
+          <a href="#top" className="logo">
+            KOLD WRLD<Star />
+          </a>
+
+          <p>AN ARCHIVE OF A FROZEN WORLD.</p>
+
+          <a href="#top" className="back-to-top">
+            BACK TO TOP ↑
+          </a>
+        </div>
+
+        <div className="container footer-bottom">
+          <span>INDEPENDENT FASHION LABEL</span>
+          <span>LAGOS, NIGERIA</span>
+          <span>© {new Date().getFullYear()} KOLD WRLD</span>
+        </div>
       </footer>
     </main>
   );
