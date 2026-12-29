@@ -1,44 +1,44 @@
 
 import BrevoForm from "./BrevoForm";
 
+function SectionLabel({ children }) {
+  return <p className="eyebrow">{children}</p>;
+}
+
 function ArrowIcon() {
   return (
     <svg
-      viewBox="0 0 18 18"
-      width="14"
-      height="14"
+      className="arrow-icon"
+      viewBox="0 0 16 16"
       fill="none"
       aria-hidden="true"
     >
       <path
-        d="M3.5 14.5L14 4M5 4h9v9"
+        d="M3 3L13 13M5 13H13V5"
         stroke="currentColor"
-        strokeWidth="1.4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+        strokeWidth="1.3"
+        strokeLinecap="square"
       />
     </svg>
   );
-}
-
-function SectionLabel({ children }) {
-  return <p className="eyebrow">{children}</p>;
 }
 
 export default function Home() {
   return (
     <main>
       {/* HEADER */}
-      <header className="header">
-        <a href="#top" className="logo" aria-label="KOLD WRLD home">
-          KOLD WRLD
-        </a>
+      <header className="site-header">
+        <div className="container header-inner">
+          <a href="#top" className="logo" aria-label="KOLD WRLD home">
+            KOLD WRLD
+          </a>
 
-        <nav className="nav" aria-label="Main navigation">
-          <a href="#story">STORY</a>
-          <a href="#archive">ARCHIVE</a>
-          <a href="#join">RELEASE</a>
-        </nav>
+          <nav className="nav" aria-label="Main navigation">
+            <a href="#story">STORY</a>
+            <a href="#archive">ARCHIVE</a>
+            <a href="#join">RELEASE</a>
+          </nav>
+        </div>
       </header>
 
       {/* CAMPAIGN HERO */}
@@ -46,21 +46,20 @@ export default function Home() {
         <div className="hero-image">
           <img
             src="/kold-wrld-campaign.jpg%20.JPG"
-            alt="KOLD WRLD campaign — an editorial study of a frozen world"
+            alt="KOLD WRLD original campaign artwork"
           />
         </div>
 
-        <div className="hero-caption">
-          <p>
+        <div className="container hero-caption">
+          <p className="hero-location">
             INDEPENDENT FASHION LABEL
-            <span> LAGOS, NIGERIA</span>
+            <span> · </span>
+            LAGOS, NIGERIA
           </p>
 
           <a href="#story" className="hero-link">
             ENTER THE WORLD
-            <span className="hero-arrow">
-              <ArrowIcon />
-            </span>
+            <ArrowIcon />
           </a>
         </div>
       </section>
@@ -69,7 +68,7 @@ export default function Home() {
       <section className="section story-section" id="story">
         <div className="container">
           <div className="section-heading">
-            <SectionLabel>THE ORIGIN</SectionLabel>
+            <SectionLabel>01 — THE ORIGIN</SectionLabel>
             <span className="section-index">LAGOS, NIGERIA</span>
           </div>
 
@@ -81,8 +80,9 @@ export default function Home() {
 
           <div className="story-grid">
             <p className="section-copy story-lead">
-              Some experiences make you grow up
-              before you're ready.
+              In Lagos, cold isn't a climate.
+              It's a metaphor for the circumstances
+              that shape us.
             </p>
 
             <div className="story-body">
@@ -92,17 +92,22 @@ export default function Home() {
               </p>
 
               <p className="section-copy">
-                Founded in Lagos, Nigeria, the label
-                explores the experiences that shape
-                identity, the circumstances that test
-                us and the strength developed along
-                the way.
+                Born in a city defined by heat,
+                movement and contrast, the label
+                uses cold to speak about the
+                experiences that shape who we become.
               </p>
 
               <p className="section-copy">
-                Clothing becomes a record of those
-                experiences — something personal,
-                considered and lasting.
+                Pressure. Uncertainty. Adaptation.
+                The instinct to endure and evolve.
+              </p>
+
+              <p className="section-copy">
+                We approach clothing as more than
+                something to wear. Each garment is
+                part of an ongoing record of identity
+                and experience.
               </p>
 
               <p className="story-signature">
@@ -119,32 +124,33 @@ export default function Home() {
       <section className="section archive-section" id="archive">
         <div className="container">
           <div className="section-heading">
-            <SectionLabel>THE ARCHIVE</SectionLabel>
+            <SectionLabel>02 — THE ARCHIVE</SectionLabel>
             <span className="section-index">OBJECT 001</span>
           </div>
 
           <div className="archive-intro">
             <h2>
-              A RECORD OF
+              THE FIRST
               <br />
-              WHAT WE BECOME.
+              OBJECT.
             </h2>
 
             <p className="section-copy">
-              An evolving record of garments and
-              objects documenting the identity,
-              ideas and experiences behind KOLD WRLD.
+              An evolving record of garments
+              and ideas, beginning with the
+              first KOLD WRLD garment.
             </p>
           </div>
 
           <article className="archive-piece">
             <div className="archive-topline">
-              <span>KOLD WRLD</span>
+              <span>GARMENT STUDY</span>
               <span>OBJECT 001</span>
             </div>
 
             <div className="archive-title-row">
               <h3>THE WARMTH TEE</h3>
+
               <span className="archive-status">
                 IN DEVELOPMENT
               </span>
@@ -157,7 +163,7 @@ export default function Home() {
                   alt="KOLD WRLD Warmth Tee front concept"
                 />
                 <figcaption>
-                  <span>FRONT VIEW</span>
+                  <span>01 / FRONT</span>
                   <span>GARMENT STUDY</span>
                 </figcaption>
               </figure>
@@ -168,7 +174,7 @@ export default function Home() {
                   alt="KOLD WRLD Warmth Tee back concept"
                 />
                 <figcaption>
-                  <span>BACK VIEW</span>
+                  <span>02 / BACK</span>
                   <span>GARMENT STUDY</span>
                 </figcaption>
               </figure>
@@ -185,31 +191,24 @@ export default function Home() {
               PRODUCTION DETAILS SUBJECT TO APPROVAL.
             </p>
           </article>
-
-          <div className="archive-end">
-            <SectionLabel>
-              THE FIRST RELEASE IS IN DEVELOPMENT.
-            </SectionLabel>
-            <p>THE ARCHIVE CONTINUES.</p>
-          </div>
         </div>
       </section>
 
       {/* FIRST RELEASE */}
       <section className="release-section" id="join">
         <div className="container release-inner">
-          <SectionLabel>FIRST RELEASE</SectionLabel>
+          <SectionLabel>03 — FIRST RELEASE</SectionLabel>
 
           <h2>
-            BE PART OF
+            THE FIRST
             <br />
-            <span>THE ARCHIVE.</span>
+            <span>RELEASE.</span>
           </h2>
 
           <p className="release-copy">
-            Get early access to first-release
-            announcements and follow the evolution
-            of KOLD WRLD.
+            Join the list for first-release updates
+            and be among the first to hear when
+            the Warmth Tee is ready.
           </p>
 
           <div className="release-form">
@@ -217,7 +216,11 @@ export default function Home() {
           </div>
 
           <p className="release-note">
-            INDEPENDENT FASHION LABEL · LAGOS, NIGERIA
+            FIRST RELEASE · LAGOS, NIGERIA
+          </p>
+
+          <p className="release-status">
+            RELEASE UPDATES AND EARLY ACCESS INFORMATION
           </p>
         </div>
       </section>
@@ -225,20 +228,26 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="footer">
         <div className="container footer-main">
-          <a href="#top" className="logo">
+          <a href="#top" className="footer-logo">
             KOLD WRLD
           </a>
 
-          <p>AN ARCHIVE OF A FROZEN WORLD.</p>
+          <p className="footer-location">
+            INDEPENDENT FASHION LABEL · LAGOS, NIGERIA
+          </p>
 
           <a href="#top" className="back-to-top">
             BACK TO TOP ↑
           </a>
         </div>
 
+        <div className="container footer-cold-room">
+          <span>THE COLD ROOM</span>
+          <span>AN ARCHIVE OF A FROZEN WORLD.</span>
+        </div>
+
         <div className="container footer-bottom">
-          <span>INDEPENDENT FASHION LABEL</span>
-          <span>LAGOS, NIGERIA</span>
+          <span>EST. BELOW ZERO</span>
           <span>© {new Date().getFullYear()} KOLD WRLD</span>
         </div>
       </footer>
