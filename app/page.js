@@ -32,6 +32,13 @@ export default function Home() {
 
       {/* HERO */}
       <section className="hero" id="top">
+        <div className="hero-image">
+          <img
+            src="/kold-wrld-campaign.jpg.JPG"
+            alt="KOLD WRLD — an editorial study of a frozen world"
+          />
+        </div>
+
         <div className="hero-content">
           <SectionLabel>
             INDEPENDENT FASHION LABEL · LAGOS, NIGERIA
