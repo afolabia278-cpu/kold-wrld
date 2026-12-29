@@ -21,7 +21,6 @@ export default function Home() {
         <a href="#top" className="logo">
           KOLD WRLD<Star />
         </a>
-
         <nav className="nav" aria-label="Main navigation">
           <a href="#story">STORY</a>
           <a href="#archive">ARCHIVE</a>
@@ -34,7 +33,7 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-image">
           <img
-            src="/kold-wrld-campaign.jpg.JPG"
+            src="/kold-wrld-campaign.jpg%20.JPG"
             alt="KOLD WRLD — an editorial study of a frozen world"
           />
         </div>
@@ -43,7 +42,6 @@ export default function Home() {
           <SectionLabel>
             INDEPENDENT FASHION LABEL · LAGOS, NIGERIA
           </SectionLabel>
-
           <div className="hero-mark">
             <Star />
           </div>
@@ -59,7 +57,6 @@ export default function Home() {
             <br />
             <span>THAT'S THE POINT.</span>
           </h2>
-
           <p className="hero-description">
             A world built from survival.
             <br />
@@ -94,7 +91,6 @@ export default function Home() {
           <p className="statement-note">
             So we learned to make our own.
           </p>
-
           <div className="statement-footer">
             RESILIENCE. &nbsp; SURVIVAL. &nbsp; EVOLUTION.
           </div>
@@ -108,7 +104,6 @@ export default function Home() {
             <SectionLabel>01 — THE ORIGIN</SectionLabel>
             <span className="section-index">KW / 001</span>
           </div>
-
           <h2 className="story-title">
             KIDS WHO HAD
             <br />
@@ -122,7 +117,6 @@ export default function Home() {
               that demand strength before
               they're ready.
             </p>
-
             <div className="story-body">
               <p className="section-copy">
                 KOLD WRLD takes its name from
@@ -135,7 +129,6 @@ export default function Home() {
                 Learning to adapt, endure and evolve
                 in a world that offers no guarantees.
               </p>
-
               <p className="section-copy">
                 We see clothing as more than
                 something to wear. It is a record
@@ -149,7 +142,6 @@ export default function Home() {
               </p>
             </div>
           </div>
-
           <div className="story-closing">
             <SectionLabel>
               WHAT WE STAND FOR
@@ -178,7 +170,6 @@ export default function Home() {
               <br />
               A FROZEN WORLD.
             </h2>
-
             <p className="section-copy">
               An evolving collection of garments
               and objects documenting identity,
@@ -191,14 +182,12 @@ export default function Home() {
               <span>KOLD WRLD — ARCHIVE SERIES</span>
               <span>ARCHIVE 001</span>
             </div>
-
             <div className="archive-title-row">
               <h3>THE WARMTH TEE</h3>
               <span className="archive-status">
                 IN DEVELOPMENT
               </span>
             </div>
-
             <div className="archive-views">
               <figure>
                 <img
@@ -210,7 +199,6 @@ export default function Home() {
                   <span>GARMENT STUDY</span>
                 </figcaption>
               </figure>
-
               <figure>
                 <img
                   src="/warmth-tee-back.png.jpg"
@@ -222,7 +210,6 @@ export default function Home() {
                 </figcaption>
               </figure>
             </div>
-
             <div className="archive-description">
               <span>WHITE / CAMO</span>
               <span>280 GSM HEAVYWEIGHT COTTON</span>
@@ -234,7 +221,6 @@ export default function Home() {
               PRODUCTION DETAILS SUBJECT TO APPROVAL.
             </p>
           </article>
-
           <div className="archive-end">
             <SectionLabel>
               THE FIRST COLLECTION IS IN DEVELOPMENT.
@@ -250,7 +236,6 @@ export default function Home() {
           <SectionLabel>
             03 — FIRST RELEASE
           </SectionLabel>
-
           <h2>
             BE PART OF
             <br />
@@ -270,7 +255,6 @@ export default function Home() {
           <p className="release-note">
             FIRST RELEASE · LAGOS, NIGERIA
           </p>
-
           <p className="release-status">
             ANNOUNCEMENT TO FOLLOW.
           </p>
@@ -284,7 +268,6 @@ export default function Home() {
             <SectionLabel>04 — CONTACT</SectionLabel>
             <span className="section-index">OPEN CHANNEL</span>
           </div>
-
           <h2>
             THE WORLD
             <br />
@@ -311,16 +294,10 @@ export default function Home() {
 
           <p>AN ARCHIVE OF A FROZEN WORLD.</p>
 
-          <div className="footer-cold-room">
-            <span>THE COLD ROOM</span>
-            <span>LAGOS, NIGERIA</span>
-          </div>
-
           <a href="#top" className="back-to-top">
             BACK TO TOP ↑
           </a>
         </div>
-
         <div className="container footer-bottom">
           <span>INDEPENDENT FASHION LABEL</span>
           <span>LAGOS, NIGERIA</span>
